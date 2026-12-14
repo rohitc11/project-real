@@ -38,11 +38,6 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href={SITE.social.linkedin} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                LinkedIn
-              </a>
-            </li>
-            <li>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
                 WhatsApp
               </a>

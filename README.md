@@ -4,7 +4,7 @@ Next.js 16 · Tailwind CSS 4. Design brief: [DESIGN_PROMPT.md](DESIGN_PROMPT.md)
 
 ```bash
 npm install
-npm run dev     # http://localhost:3000
+npm run dev     # http://localhost:3100
 npm run build
 ```
 

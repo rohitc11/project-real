@@ -8,7 +8,7 @@ function siteUrl() {
   if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
     return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
   }
-  return "http://localhost:3000";
+  return "http://localhost:3100"; // same port as the dev/start scripts in package.json
 }
 
 export const SITE = {
@@ -17,13 +17,11 @@ export const SITE = {
   description: "Real estate and brand marketing.",
   url: siteUrl(),
 
-  // PLACEHOLDER — every contact detail below must be replaced before launch.
-  email: "hello@example.com",
-  phone: "+1 555 010 2030",
-  whatsapp: "15550102030", // digits only, with country code
+  email: "keyturnmediaco@gmail.com",
+  phone: "+91 90547 87477",
+  whatsapp: "919054787477", // digits only, with country code
   social: {
-    instagram: "https://instagram.com/",
-    linkedin: "https://linkedin.com/",
+    instagram: "https://www.instagram.com/keyturn.media/",
   },
 } as const;
 
